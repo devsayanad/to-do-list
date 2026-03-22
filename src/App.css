@@ -1,0 +1,36 @@
+h1{
+  font-weight: 700;
+  font-size: 45px;
+  margin: 10px;
+  margin-bottom: 20px;
+  color: #ffffff
+}
+
+input{
+  width: 100%
+}
+
+
+
+.s-row{
+  text-align: left;
+  margin: 10px 5px;
+  color: #ffffff
+}
+
+body{
+  background-color: #000000
+}
+
+.s-button{
+  min-width: 80px;
+}
+
+.s-time{
+  width: 135px;
+ 
+}
+
+.s-date{
+  width: 215px;
+}
